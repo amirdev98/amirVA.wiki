@@ -1,2 +1,1 @@
-# Het analyseren was heel moeilijk aan h
-et begin, uit de presentatie die Vervoerregio Amsterdam gaf werd niet goed duidelijk wat er van ons verwacht werd.
+Het analyseren was heel moeilijk aan het begin, uit de presentatie die Vervoerregio Amsterdam gaf werd niet goed duidelijk wat er van ons verwacht werd.
